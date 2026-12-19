@@ -1,5 +1,5 @@
 def obtener_mensaje():
-    return "Bienvenido a DevOps Final Exam"
+    return "Inicio de sesión correcto: bienvenido, usuario"
 
 
 if __name__ == "__main__":

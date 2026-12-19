@@ -1,5 +1,5 @@
 def obtener_mensaje():
-    return "Bienvenido a DevOps Final Exam"
+    return "Panel principal: 3 proyectos activos"
 
 
 if __name__ == "__main__":
